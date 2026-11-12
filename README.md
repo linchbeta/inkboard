@@ -4,6 +4,9 @@
 
 断网也不至于黑屏。固件里带了一份月历，和服务器画的逐像素一致，连不上的时候就显示它。
 
+3.98 寸黑白黄红3D打印外壳和硬件可以参考：https://makerworld.com.cn/zh/models/3248056
+4.2 寸黑白红3D打印外壳和硬件可以参考：https://makerworld.com.cn/zh/models/2462405
+
 仓库分三块：
 
 - `server/` 后端。TypeScript 写的，用 Hono 和 Node 自带的 SQLite，不需要另装数据库，Docker 一条命令就能起来。网页后台针对手机做过，可以多人、多屏，每块屏有自己的播放列表和内容，也可以几块屏同步。
